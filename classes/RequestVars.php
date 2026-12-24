@@ -1192,7 +1192,7 @@ class RequestVars
 	* @param	bool	$trim		Indicates whether trim() should be applied to string values.
 	* 								Default is true.
 	*/
-	public function recursive_set_var(&$var, $default, $multibyte, $trim = true)
+	public function recursive_set_var($var, $default, $multibyte, $trim = true)
 	{
 		if (is_array($var) !== is_array($default))
 		{
